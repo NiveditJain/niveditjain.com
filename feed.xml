@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nivedit Jain</title>
+    <link>https://niveditjain.com/</link>
+    <description>Notes and writing by Nivedit Jain.</description>
+    <language>en</language>
+    <atom:link href="https://niveditjain.com/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Hello, world</title>
+      <link>https://niveditjain.com/posts/hello-world/</link>
+      <guid>https://niveditjain.com/posts/hello-world/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The first post on Nivedit Jain's blog.</description>
+    </item>
+  </channel>
+</rss>
